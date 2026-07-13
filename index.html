@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Babyyyy ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+  <h1>For My Princess Komal ❤️</h1>
+
+  <p class="subtitle">
+    <span id="typing"></span>
+</p>
+
+  <div class="cover-card">
+
+    <h2>Babyyyy... Do You Love Me? 🥺</h2>
+
+    <div class="buttons">
+
+      <button id="yesBtn">
+        YES ❤️
+      </button>
+
+      <button id="noBtn">
+        NO 🙈
+      </button>
+
+    </div>
+
+  </div>
+
+  <div id="loveContent" class="hidden">
+
+    <div class="glass">
+
+      <h2>Reasons Why I Love You 💕</h2>
+
+      <div class="reason">✨ Your Cute Smile</div>
+      <div class="reason">✨ Your Caring Nature</div>
+      <div class="reason">✨ Your Beautiful Heart</div>
+      <div class="reason">✨ You Make My Life Better</div>
+      <div class="reason">✨ You're My Forever ❤️</div>
+
+    </div>
+
+    <div class="glass">
+
+      <h2>💌 My Letter 💌</h2>
+
+      <button id="letterBtn">
+        Open My Letter 💌
+      </button>
+
+      <div id="secretLetter">
+
+        <p>
+          My Dearest Komal ❤️
+        </p>
+
+        <p>
+          Thank you for coming into my life.
+          Every day with you feels magical.
+        </p>
+
+        <p>
+          I promise to love you,
+          support you,
+          and stay beside you forever. 💖
+        </p>
+
+        <p>
+          Yours Always,<br>
+          Shahir 🤍
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="glass">
+
+      <h2>💖 Together Since 💖</h2>
+
+      <h3 id="counter"></h3>
+
+    </div>
+
+  </div>
+
+</div>
+<section class="timeline">
+
+<h2>💕 Our Journey 💕</h2>
+
+<div class="time-card">
+<h3>💖 21 June 2025</h3>
+<p>The day my heart found its home. ❤️</p>
+</div>
+
+<div class="time-card">
+<h3>🌹 Every Day</h3>
+<p>Every single day with you becomes my favorite memory.</p>
+</div>
+
+<div class="time-card">
+<h3>♾️ Forever</h3>
+<p>No matter where life takes us, I'll always choose you.</p>
+</div>
+
+</section>
+<section class="gallery">
+
+<h2>📸 Our Beautiful Memories 📸</h2>
+
+<div class="slider">
+
+<img id="galleryImg" src="photo1.jpg">
+
+<p id="caption">❤️ My Favorite Smile ❤️</p>
+
+<div class="buttons">
+<button onclick="prevPhoto()">⬅️</button>
+<button onclick="nextPhoto()">➡️</button>
+</div>
+
+</div>
+
+</section>
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<section class="glass final-section">
+
+<h2>❤️ THE END...? ❤️</h2>
+
+<p>
+Maybe this is the end of this little website... 🌹
+<br><br>
+But this is only the beginning of our forever. ♾️❤️
+</p>
+
+<h3>✨ One Last Promise ✨</h3>
+
+<p>
+No matter what happens...
+<br>
+I'll always choose you.
+<br><br>
+Forever Yours,
+<br>
+❤️ Shahir ❤️
+</p>
+
+<button id="finalBtn" onclick="showEnding()">
+💖 One Last Click 💖
+</button>
+<div id="ending" style="display:none;">
+
+<h2>🫂 A Hug For You 🫂</h2>
+
+<p style="font-size:35px;">🫂</p>
+
+<p>Come here Babyyyy... ❤️</p>
+
+<h2>😘 Kisses 😘</h2>
+
+<p style="font-size:30px;">😘 💋 😘 💋 😘</p>
+
+<p>
+Forehead Kiss 😘<br>
+Left Cheek Kiss 😘<br>
+Right Cheek Kiss 😘<br>
+One Sweet Kiss 💋<br><br>
+
+❤️ I Love You Forever ❤️
+</p>
+
+</div>
+</section>
+
+<footer class="footer">
+  Made with ❤️ by Shahir — Forever Yours, Komal 💖
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script src="Script.js"></script>
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <h2>💖 Forever? 💖</h2>
+    <p>Will You Stay With Me Forever, Komal? 🥺❤️</p>
+    <button onclick="closePopup()">Forever Yes 💍</button>
+  </div>
+</div>
+<div id="letter" class="letter">
+  <div class="letter-box">
+    <h2>💌 To My Princess Komal 💌</h2>
+
+    <p>
+      My Dearest Komal ❤️<br><br>
+
+      Thank you for being the most beautiful part of my life.
+      Every day with you is my favorite memory, and every tomorrow
+      is my biggest dream. 🌹<br><br>
+
+      No matter what happens, I promise to love you,
+      respect you and stay by your side forever. 💍❤️<br><br>
+
+      I Love You Forever. ♾️❤️<br><br>
+
+      — Yours Always,<br>
+      Shahir 🫶
+    </p>
+
+    <button onclick="closeLetter()">❤️ I Love You ❤️</button>
+  </div>
+</div>
+</body>
+</html>
